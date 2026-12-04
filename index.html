@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dry Bean Breeding</title>
+<meta name="description" content="Dry Bean Breeding and Computational Biology, phone edition">
+<meta name="theme-color" content="#2a221d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Dry Bean">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="phone.css">
+</head>
+<body>
+<header class="mast" id="mast">
+  <a class="brand" href="#/lines">
+    <svg class="brandmark" viewBox="0 0 64 40" aria-hidden="true">
+      <path d="M6 21C6 11 14 5.5 25 5.5c11.5 0 19 5.5 19 13 0 4.4-3.2 6-7 6-3.3 0-5 2.4-5 5.6 0 5.8-5.6 9.6-12.6 9.6C11.4 39.7 6 31 6 21z" fill="#7d1d2c" stroke="#3d0b14" stroke-width="1.4"/>
+      <path d="M12 17c2-3.8 5.6-6 10-6.2" stroke="#fff" stroke-opacity=".3" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <ellipse cx="34.6" cy="23.4" rx="3.4" ry="1.7" transform="rotate(-35 34.6 23.4)" fill="#ffc72a"/>
+      <path d="M44 12c5-6 11-7 16-5-3 1-5 3-6 6" stroke="#8fae6b" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div><b>Dry Bean Breeding</b><span>Computational Biology · <i>field copy</i></span></div>
+  </a>
+  <button class="stamp" id="dataStamp" aria-label="Data and settings">–</button>
+</header>
+<main id="main"><div class="boot">Opening the seed room…</div></main>
+<nav class="tabs" id="tabs" aria-label="Sections">
+  <a href="#/lines" data-tab="lines"><span>Lines</span></a>
+  <a href="#/compare" data-tab="compare"><span>Compare</span><em id="cmpN" hidden></em></a>
+  <a href="#/canning" data-tab="canning"><span>Canning</span></a>
+  <a href="#/pinned" data-tab="pinned"><span>Pinned</span></a>
+</nav>
+<div id="toast" role="status"></div>
+<script src="phone.js"></script>
+</body>
+</html>
